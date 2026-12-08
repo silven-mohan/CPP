@@ -4,10 +4,11 @@
 
 
 #include <iostream>
+#include <string>
 
 
 int main(){
-    std::stringgit  name;
+    std::string name;
 
     //Taking data from the user:
     std::cout << "Enter your name: " << std::endl;
