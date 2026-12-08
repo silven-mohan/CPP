@@ -2,3 +2,5 @@
 # Executables:
 *.exe
 *.out
+# Build output (make):
+bin/
